@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOP SEVEN — Luxury Cars</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              300: '#f0d060',
+              400: '#d4af37',
+              500: '#b8962e',
+              600: '#9a7d25',
+            },
+            ink: {
+              950: '#0a0a0b',
+              900: '#111113',
+              800: '#18181c',
+              700: '#222228',
+              600: '#2e2e38',
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body: ['Jost', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-ink-950 text-zinc-200 font-body antialiased overflow-x-hidden">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500" aria-label="Main navigation">
+    <div class="nav-inner px-6 md:px-12 lg:px-20 py-5 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-3 group" aria-label="TOP SEVEN Home">
+        <div class="logo-badge w-10 h-10 rounded-full border border-gold-400 flex items-center justify-center relative overflow-hidden">
+          <span class="font-display font-bold text-gold-400 text-lg leading-none">7</span>
+          <div class="logo-shine"></div>
+        </div>
+        <div class="leading-none">
+          <span class="font-display font-semibold tracking-[0.25em] text-white text-sm uppercase block">TOP SEVEN</span>
+          <span class="text-gold-400 text-[9px] tracking-[0.4em] uppercase font-body font-300 block mt-0.5">Luxury Cars</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center gap-10" role="list">
+        <li><a href="#fleet" class="nav-link text-xs tracking-[0.2em] uppercase font-body font-300 text-zinc-400 hover:text-gold-400 transition-colors duration-300">Fleet</a></li>
+        <li><a href="#about" class="nav-link text-xs tracking-[0.2em] uppercase font-body font-300 text-zinc-400 hover:text-gold-400 transition-colors duration-300">About</a></li>
+        <li><a href="#contact" class="nav-link text-xs tracking-[0.2em] uppercase font-body font-300 text-zinc-400 hover:text-gold-400 transition-colors duration-300">Contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <div class="hidden md:flex items-center gap-4">
+        <a href="#contact" class="btn-gold text-[10px] tracking-[0.25em] uppercase px-7 py-3 font-body font-500">
+          Book a Viewing
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-line w-6 h-px bg-zinc-300 block transition-all duration-300"></span>
+        <span class="hamburger-line w-4 h-px bg-gold-400 block transition-all duration-300 ml-2"></span>
+        <span class="hamburger-line w-6 h-px bg-zinc-300 block transition-all duration-300"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden overflow-hidden transition-all duration-500 max-h-0" role="navigation" aria-label="Mobile navigation">
+      <div class="bg-ink-900 border-t border-zinc-800 px-6 py-8 flex flex-col gap-6">
+        <a href="#fleet" class="mobile-nav-link text-sm tracking-[0.2em] uppercase text-zinc-300 hover:text-gold-400 transition-colors">Fleet</a>
+        <a href="#about" class="mobile-nav-link text-sm tracking-[0.2em] uppercase text-zinc-300 hover:text-gold-400 transition-colors">About</a>
+        <a href="#contact" class="mobile-nav-link text-sm tracking-[0.2em] uppercase text-zinc-300 hover:text-gold-400 transition-colors">Contact</a>
+        <a href="#contact" class="btn-gold text-[10px] tracking-[0.25em] uppercase px-6 py-3 text-center font-500 mt-2">Book a Viewing</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+
+    <!-- Background image with overlay -->
+    <div class="hero-bg absolute inset-0">
+      <img src="cars/g-1.jpg" alt="Luxury car hero background" class="w-full h-full object-cover object-center opacity-40" />
+      <div class="absolute inset-0 bg-gradient-to-b from-ink-950/80 via-ink-950/40 to-ink-950/95"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-ink-950/70 via-transparent to-ink-950/70"></div>
+    </div>
+
+    <!-- Gold horizontal rule decoration -->
+    <div class="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold-400/20 to-transparent pointer-events-none"></div>
+
+    <!-- Hero content -->
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <p class="hero-tag text-gold-400 text-[10px] tracking-[0.5em] uppercase font-body font-300 mb-8 opacity-0">Established in Excellence</p>
+
+      <h1 class="hero-title font-display font-300 text-white leading-[0.9] mb-8 opacity-0">
+        <span class="block text-6xl md:text-8xl lg:text-[110px] italic text-zinc-100">Excellence</span>
+        <span class="block text-5xl md:text-7xl lg:text-[90px] tracking-[0.15em] text-gold-400 non-italic uppercase">on Wheels</span>
+      </h1>
+
+      <p class="hero-sub max-w-lg mx-auto text-zinc-400 text-sm md:text-base leading-relaxed font-body font-300 mb-12 opacity-0">
+        Albania's premier destination for the world's finest automobiles. Curated for those who demand nothing less than extraordinary.
+      </p>
+
+      <div class="hero-btns flex flex-col sm:flex-row items-center justify-center gap-4 opacity-0">
+        <a href="#fleet" class="btn-gold px-10 py-4 text-[11px] tracking-[0.3em] uppercase font-500">Explore the Fleet</a>
+        <a href="#contact" class="btn-outline px-10 py-4 text-[11px] tracking-[0.3em] uppercase font-500">Talk to Us</a>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-60">
+      <span class="text-[9px] tracking-[0.4em] uppercase text-zinc-500 font-body">Scroll</span>
+      <div class="scroll-line w-px h-10 bg-gradient-to-b from-gold-400 to-transparent"></div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE STRIP ===================== -->
+  <div class="marquee-strip border-y border-zinc-800/50 bg-ink-900/80 py-4 overflow-hidden" aria-hidden="true">
+    <div class="marquee-track flex gap-16 whitespace-nowrap">
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Premium Selection</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">White Glove Service</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Exclusive Inventory</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Top Seven Certified</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Premium Selection</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">White Glove Service</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Exclusive Inventory</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+      <span class="marquee-item text-[10px] tracking-[0.4em] uppercase text-zinc-600 font-body">Top Seven Certified</span>
+      <span class="marquee-sep text-gold-400">✦</span>
+    </div>
+  </div>
+
+  <!-- ===================== FLEET ===================== -->
+  <section id="fleet" class="py-28 md:py-36 px-6 md:px-12 lg:px-20 max-w-screen-2xl mx-auto">
+
+    <!-- Section Header -->
+    <div class="text-center mb-16 md:mb-24">
+      <p class="section-tag text-gold-400 text-[10px] tracking-[0.5em] uppercase font-body font-300 mb-4">Our Collection</p>
+      <h2 class="font-display font-300 text-5xl md:text-6xl lg:text-7xl text-white leading-tight">
+        The <span class="italic text-gold-400">Fleet</span>
+      </h2>
+      <div class="gold-divider mx-auto mt-8"></div>
+    </div>
+
+    <!-- Cars Grid -->
+    <div id="fleet-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
+      <!-- JS renders cards here -->
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="py-28 md:py-36 bg-ink-900/50 relative overflow-hidden">
+
+    <!-- Decorative element -->
+    <div class="absolute top-0 right-0 w-1/2 h-full opacity-5 pointer-events-none">
+      <div class="w-full h-full bg-gradient-to-l from-gold-400 to-transparent"></div>
+    </div>
+
+    <div class="max-w-screen-xl mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+
+        <!-- Text -->
+        <div>
+          <p class="section-tag text-gold-400 text-[10px] tracking-[0.5em] uppercase font-body font-300 mb-5">Our Story</p>
+          <h2 class="font-display font-300 text-5xl md:text-6xl text-white leading-tight mb-8">
+            Passion Refined<br/><span class="italic text-zinc-400">into Purpose</span>
+          </h2>
+          <div class="gold-divider mb-10"></div>
+          <p class="text-zinc-400 leading-relaxed font-body font-300 text-sm md:text-base mb-6">
+            TOP SEVEN was born from a singular conviction: that acquiring a luxury automobile should be as exceptional as driving one. Based in the heart of Tirana, we have spent years assembling relationships with the world's most prestigious marques to bring you a collection without compromise.
+          </p>
+          <p class="text-zinc-400 leading-relaxed font-body font-300 text-sm md:text-base mb-10">
+            Every vehicle in our fleet is handpicked, meticulously inspected, and presented with complete transparency. We don't just sell cars — we curate experiences and build lifelong relationships with those who share our devotion to automotive excellence.
+          </p>
+
+          <!-- Founder note -->
+          <blockquote class="border-l-2 border-gold-400 pl-6">
+            <p class="font-display italic text-zinc-300 text-xl md:text-2xl leading-relaxed mb-4">
+              "The car you drive is a statement. We ensure that statement is flawless."
+            </p>
+            <cite class="text-[10px] tracking-[0.3em] uppercase text-gold-400 font-body not-italic">— The Founder, TOP SEVEN</cite>
+          </blockquote>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 gap-6">
+          <div class="stat-card p-8 bg-ink-800/60 border border-zinc-800 rounded-sm relative overflow-hidden group">
+            <div class="stat-glow"></div>
+            <p class="font-display text-5xl md:text-6xl font-300 text-gold-400 mb-2" data-count="8">8</p>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-body">Premium Brands</p>
+          </div>
+          <div class="stat-card p-8 bg-ink-800/60 border border-zinc-800 rounded-sm relative overflow-hidden group">
+            <div class="stat-glow"></div>
+            <p class="font-display text-5xl md:text-6xl font-300 text-gold-400 mb-2" data-count="200">200+</p>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-body">Cars Sold</p>
+          </div>
+          <div class="stat-card p-8 bg-ink-800/60 border border-zinc-800 rounded-sm relative overflow-hidden group">
+            <div class="stat-glow"></div>
+            <p class="font-display text-5xl md:text-6xl font-300 text-gold-400 mb-2" data-count="7">7</p>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-body">Years of Excellence</p>
+          </div>
+          <div class="stat-card p-8 bg-ink-800/60 border border-zinc-800 rounded-sm relative overflow-hidden group">
+            <div class="stat-glow"></div>
+            <p class="font-display text-5xl md:text-6xl font-300 text-gold-400 mb-2" data-count="100">100%</p>
+            <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-500 font-body">Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="py-28 md:py-36 px-6 md:px-12 lg:px-20 max-w-screen-xl mx-auto">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-tag text-gold-400 text-[10px] tracking-[0.5em] uppercase font-body font-300 mb-4">What They Say</p>
+      <h2 class="font-display font-300 text-5xl md:text-6xl text-white">
+        Client <span class="italic text-gold-400">Voices</span>
+      </h2>
+      <div class="gold-divider mx-auto mt-8"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="testimonial-card p-8 bg-ink-900 border border-zinc-800 rounded-sm relative">
+        <div class="flex gap-1 mb-6" aria-label="5 stars">
+          <span class="text-gold-400 text-sm">★★★★★</span>
+        </div>
+        <p class="font-display italic text-zinc-300 text-lg leading-relaxed mb-8">
+          "From first call to handing over the keys, the experience was extraordinary. TOP SEVEN redefines what it means to buy a luxury car."
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold-400/10 border border-gold-400/30 flex items-center justify-center">
+            <span class="font-display text-gold-400 font-600">A</span>
+          </div>
+          <div>
+            <p class="text-white text-sm font-body font-500">Arben Krasniqi</p>
+            <p class="text-zinc-600 text-[10px] tracking-[0.2em] uppercase">Bentley Continental GT Owner</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card p-8 bg-ink-900 border border-zinc-800 rounded-sm relative featured-testimonial">
+        <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold-400 to-transparent"></div>
+        <div class="flex gap-1 mb-6" aria-label="5 stars">
+          <span class="text-gold-400 text-sm">★★★★★</span>
+        </div>
+        <p class="font-display italic text-zinc-200 text-lg leading-relaxed mb-8">
+          "I've dealt with luxury dealers across Europe. None come close to the level of discretion, knowledge, and attention to detail that TOP SEVEN provides."
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold-400/10 border border-gold-400/30 flex items-center justify-center">
+            <span class="font-display text-gold-400 font-600">E</span>
+          </div>
+          <div>
+            <p class="text-white text-sm font-body font-500">Elena Marku</p>
+            <p class="text-zinc-600 text-[10px] tracking-[0.2em] uppercase">Mercedes S 580 Owner</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card p-8 bg-ink-900 border border-zinc-800 rounded-sm relative">
+        <div class="flex gap-1 mb-6" aria-label="5 stars">
+          <span class="text-gold-400 text-sm">★★★★★</span>
+        </div>
+        <p class="font-display italic text-zinc-300 text-lg leading-relaxed mb-8">
+          "The Escalade-V they sourced for me was exactly what I envisioned. They understood my taste before I even finished explaining it."
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold-400/10 border border-gold-400/30 flex items-center justify-center">
+            <span class="font-display text-gold-400 font-600">G</span>
+          </div>
+          <div>
+            <p class="text-white text-sm font-body font-500">Gentian Hoxha</p>
+            <p class="text-zinc-600 text-[10px] tracking-[0.2em] uppercase">Cadillac Escalade-V Owner</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / FOOTER ===================== -->
+  <footer id="contact" class="bg-ink-900 border-t border-zinc-800/70 pt-28 pb-12 px-6 md:px-12 lg:px-20">
+    <div class="max-w-screen-xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 mb-20">
+
+        <!-- Contact Info -->
+        <div>
+          <p class="section-tag text-gold-400 text-[10px] tracking-[0.5em] uppercase font-body font-300 mb-5">Get in Touch</p>
+          <h2 class="font-display font-300 text-5xl md:text-6xl text-white leading-tight mb-8">
+            Let's Find<br/><span class="italic text-gold-400">Your Car</span>
+          </h2>
+          <div class="gold-divider mb-10"></div>
+
+          <div class="space-y-6 mb-10">
+            <div class="flex items-start gap-5">
+              <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center border border-gold-400/30 rounded-sm mt-0.5">
+                <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-1">Address</p>
+                <p class="text-zinc-300 font-body font-300 text-sm">Rruga e Durrësit 14, Tiranë, Albania</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-5">
+              <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center border border-gold-400/30 rounded-sm mt-0.5">
+                <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-1">Phone</p>
+                <a href="tel:+355681234567" class="text-zinc-300 font-body font-300 text-sm hover:text-gold-400 transition-colors">+355 68 123 4567</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-5">
+              <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center border border-gold-400/30 rounded-sm mt-0.5">
+                <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-1">Email</p>
+                <a href="mailto:info@topsevenars.com" class="text-zinc-300 font-body font-300 text-sm hover:text-gold-400 transition-colors">info@topsevenars.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="flex items-center gap-4">
+            <p class="text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mr-2">Follow</p>
+            <a href="#" class="social-link w-9 h-9 flex items-center justify-center border border-zinc-700 hover:border-gold-400 transition-colors rounded-sm" aria-label="Instagram">
+              <svg class="w-3.5 h-3.5 text-zinc-400 hover:text-gold-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-link w-9 h-9 flex items-center justify-center border border-zinc-700 hover:border-gold-400 transition-colors rounded-sm" aria-label="Facebook">
+              <svg class="w-3.5 h-3.5 text-zinc-400 hover:text-gold-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-link w-9 h-9 flex items-center justify-center border border-zinc-700 hover:border-gold-400 transition-colors rounded-sm" aria-label="WhatsApp">
+              <svg class="w-3.5 h-3.5 text-zinc-400 hover:text-gold-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div>
+          <form id="contact-form" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-2">Full Name</label>
+                <input type="text" id="name" name="name" required autocomplete="name"
+                  class="form-input w-full bg-ink-800 border border-zinc-700 text-zinc-200 text-sm font-body font-300 px-5 py-4 rounded-sm focus:outline-none focus:border-gold-400 transition-colors placeholder-zinc-700"
+                  placeholder="Your name" />
+              </div>
+              <div>
+                <label for="email" class="block text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-2">Email</label>
+                <input type="email" id="email" name="email" required autocomplete="email"
+                  class="form-input w-full bg-ink-800 border border-zinc-700 text-zinc-200 text-sm font-body font-300 px-5 py-4 rounded-sm focus:outline-none focus:border-gold-400 transition-colors placeholder-zinc-700"
+                  placeholder="your@email.com" />
+              </div>
+            </div>
+            <div>
+              <label for="phone" class="block text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-2">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel"
+                class="form-input w-full bg-ink-800 border border-zinc-700 text-zinc-200 text-sm font-body font-300 px-5 py-4 rounded-sm focus:outline-none focus:border-gold-400 transition-colors placeholder-zinc-700"
+                placeholder="+355 6X XXX XXXX" />
+            </div>
+            <div>
+              <label for="interest" class="block text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-2">Vehicle of Interest</label>
+              <select id="interest" name="interest"
+                class="form-input w-full bg-ink-800 border border-zinc-700 text-zinc-200 text-sm font-body font-300 px-5 py-4 rounded-sm focus:outline-none focus:border-gold-400 transition-colors appearance-none">
+                <option value="" class="bg-ink-900">Select a vehicle...</option>
+                <option value="audi" class="bg-ink-900">Audi RS Q8</option>
+                <option value="bentley" class="bg-ink-900">Bentley Continental GT</option>
+                <option value="bmw" class="bg-ink-900">BMW X7 M60i</option>
+                <option value="cadillac" class="bg-ink-900">Cadillac Escalade-V</option>
+                <option value="cla" class="bg-ink-900">Mercedes CLA 35 AMG</option>
+                <option value="g63" class="bg-ink-900">Mercedes G 63 AMG</option>
+                <option value="gle" class="bg-ink-900">Mercedes GLE 63 S Coupe</option>
+                <option value="sclass" class="bg-ink-900">Mercedes S 580 4MATIC</option>
+                <option value="other" class="bg-ink-900">Other / Not Sure Yet</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-body mb-2">Message</label>
+              <textarea id="message" name="message" rows="5"
+                class="form-input w-full bg-ink-800 border border-zinc-700 text-zinc-200 text-sm font-body font-300 px-5 py-4 rounded-sm focus:outline-none focus:border-gold-400 transition-colors placeholder-zinc-700 resize-none"
+                placeholder="Tell us how we can assist you..."></textarea>
+            </div>
+            <button type="submit" class="btn-gold w-full py-4 text-[11px] tracking-[0.3em] uppercase font-500">
+              Send Inquiry
+            </button>
+            <p id="form-msg" class="text-center text-sm font-body hidden"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="border-t border-zinc-800/60 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-7 h-7 rounded-full border border-gold-400/50 flex items-center justify-center">
+            <span class="font-display font-bold text-gold-400 text-xs">7</span>
+          </div>
+          <span class="font-display text-zinc-600 text-sm tracking-widest uppercase">TOP SEVEN</span>
+        </div>
+        <p class="text-[10px] tracking-[0.2em] text-zinc-700 font-body uppercase">© 2025 Top Seven Luxury Cars. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== CAR MODAL ===================== -->
+  <div id="modal-overlay" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop absolute inset-0 bg-ink-950/95 backdrop-blur-sm" id="modal-backdrop"></div>
+
+    <div id="modal-panel" class="relative z-10 w-full max-w-5xl max-h-[90vh] bg-ink-900 border border-zinc-800 rounded-sm overflow-hidden flex flex-col lg:flex-row shadow-2xl">
+
+      <!-- Image Carousel -->
+      <div class="lg:w-3/5 relative bg-ink-950 flex-shrink-0 overflow-hidden" style="min-height:320px;">
+        <div id="carousel-track" class="relative w-full h-full" style="min-height:320px; height:100%;">
+          <!-- Images injected by JS -->
+        </div>
+
+        <!-- Arrows -->
+        <button id="carousel-prev" class="carousel-arrow absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center border border-zinc-700 bg-ink-950/80 hover:border-gold-400 transition-colors rounded-sm z-10" aria-label="Previous image">
+          <svg class="w-4 h-4 text-zinc-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <button id="carousel-next" class="carousel-arrow absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center border border-zinc-700 bg-ink-950/80 hover:border-gold-400 transition-colors rounded-sm z-10" aria-label="Next image">
+          <svg class="w-4 h-4 text-zinc-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/></svg>
+        </button>
+
+        <!-- Dots -->
+        <div id="carousel-dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10" aria-label="Image indicators">
+          <!-- Dots injected by JS -->
+        </div>
+      </div>
+
+      <!-- Car Details -->
+      <div class="lg:w-2/5 overflow-y-auto p-8 flex flex-col">
+
+        <!-- Close btn -->
+        <div class="flex justify-between items-start mb-6">
+          <div>
+            <p id="modal-brand" class="text-[10px] tracking-[0.4em] uppercase text-gold-400 font-body mb-1"></p>
+            <h3 id="modal-title" class="font-display font-300 text-3xl md:text-4xl text-white leading-tight"></h3>
+            <p id="modal-year" class="text-zinc-600 text-sm font-body font-300 mt-1 tracking-widest"></p>
+          </div>
+          <button id="modal-close" class="flex-shrink-0 ml-4 w-9 h-9 flex items-center justify-center border border-zinc-700 hover:border-gold-400 transition-colors rounded-sm" aria-label="Close modal">
+            <svg class="w-4 h-4 text-zinc-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="gold-divider mb-6"></div>
+
+        <!-- Specs -->
+        <div id="modal-specs" class="space-y-3 mb-8 flex-1">
+          <!-- Specs injected by JS -->
+        </div>
+
+        <a href="#contact" id="modal-inquire" class="btn-gold py-4 text-[11px] tracking-[0.3em] uppercase font-500 text-center">
+          Inquire About This Car
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
